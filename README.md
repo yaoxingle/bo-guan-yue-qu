@@ -22,12 +22,30 @@
 ---
 
 <div align="center">
-
-|
-| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| <td align="center" style="background-color:#8B5CF6; border-radius:12px; padding:16px 10px; color:#ffffff;"><div style="font-size:26px;">📚</div><div style="font-size:13px; opacity:0.85;">书籍总数</div><div style="font-size:24px; font-weight:800; margin-top:4px;">952 本</div></td> | <td align="center" style="background-color:#3B82F6; border-radius:12px; padding:16px 10px; color:#ffffff;"><div style="font-size:26px;">🗂️</div><div style="font-size:13px; opacity:0.85;">知识分类</div><div style="font-size:24px; font-weight:800; margin-top:4px;">22 类</div></td> | <td align="center" style="background-color:#10B981; border-radius:12px; padding:16px 10px; color:#ffffff;"><div style="font-size:26px;">💾</div><div style="font-size:13px; opacity:0.85;">总容量</div><div style="font-size:24px; font-weight:800; margin-top:4px;">14.68 GB</div></td> | <td align="center" style="background-color:#F59E0B; border-radius:12px; padding:16px 10px; color:#ffffff;"><div style="font-size:26px;">📄</div><div style="font-size:13px; opacity:0.85;">文件格式</div><div style="font-size:24px; font-weight:800; margin-top:4px;">4 种格式</div></td> |
-
-</div>
+<table width="100%" align="center" cellpadding="14" cellspacing="0">
+<tr>
+<td align="center" width="25%" bgcolor="#8B5CF6" style="background-color:#8B5CF6;color:#ffffff;">
+<div style="font-size:26px;line-height:1.3;">📚</div>
+<div style="font-size:13px;opacity:0.85;">书籍总数</div>
+<div style="font-size:24px;font-weight:800;margin-top:4px;">952 本</div>
+</td>
+<td align="center" width="25%" bgcolor="#3B82F6" style="background-color:#3B82F6;color:#ffffff;">
+<div style="font-size:26px;line-height:1.3;">🗂️</div>
+<div style="font-size:13px;opacity:0.85;">知识分类</div>
+<div style="font-size:24px;font-weight:800;margin-top:4px;">22 类</div>
+</td>
+<td align="center" width="25%" bgcolor="#10B981" style="background-color:#10B981;color:#ffffff;">
+<div style="font-size:26px;line-height:1.3;">💾</div>
+<div style="font-size:13px;opacity:0.85;">总容量</div>
+<div style="font-size:24px;font-weight:800;margin-top:4px;">14.68 GB</div>
+</td>
+<td align="center" width="25%" bgcolor="#F59E0B" style="background-color:#F59E0B;color:#ffffff;">
+<div style="font-size:26px;line-height:1.3;">📄</div>
+<div style="font-size:13px;opacity:0.85;">文件格式</div>
+<div style="font-size:24px;font-weight:800;margin-top:4px;">4 种格式</div>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -1275,6 +1293,23 @@ PDF 占比    ████████████████████ 97.6%
 
 > 本书库仅供**个人学习与研究**使用，所有书籍版权归原作者及出版社所有。
 > 请勿用于商业用途，下载后请于 24 小时内删除；如喜欢本书，请支持正版。
+
+---
+
+<div align="center">
+
+## 📱 关注公众号 · 阅界无界
+
+**READ WITHOUT BORDERS**
+
+扫码关注「阅界无界」，或微信搜索公众号名称。这里分享书籍推荐、读书笔记与思维导图，
+把每一次阅读变成可以复用的知识。
+
+<img src="./assets/wechat-qrcode.jpg" width="220" alt="阅界无界公众号二维码">
+
+*博观而约取，厚积而薄发。期待在公众号与你继续相遇。*
+
+</div>
 
 ---
 
