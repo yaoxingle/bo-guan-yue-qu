@@ -77,8 +77,6 @@
 
 ---
 
-<div align="right">
-
 ## 📖 书单目录（点击展开）
 
 ### 📈 01-股票投资  ·  `70 本 · 1481 MB`
@@ -1252,8 +1250,6 @@
 - 📄 [银元时代生活史 (陈存仁) (z-library.sk, 1lib.sk, z-lib.sk).pdf](<./22-社会文化与生活美学/银元时代生活史 (陈存仁) (z-library.sk, 1lib.sk, z-lib.sk).pdf>)
 
 </details>
-
-</div>
 
 ---
 
