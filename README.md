@@ -17,6 +17,8 @@
 [![Updated](https://img.shields.io/badge/更新-2026年12月01-EC4899?style=for-the-badge&logo=githubactions)](.)
 [![License](https://img.shields.io/badge/用途-个人学习研究-6B7280?style=for-the-badge&logo=readme)](.)
 
+> 📌 **书库持续更新中** —— 新书不定期补充，欢迎 Star / Watch 本仓库，第一时间获取最新收录。
+
 </div>
 
 ---
@@ -1286,6 +1288,7 @@ PDF 占比    ████████████████████ 97.6%
 2. **🔍 快速检索**：使用仓库搜索框，输入书名关键词即可定位
 3. **⬇️ 下载阅读**：点击书籍链接即可在线预览或下载（PDF / EPUB / MOBI / AZW3）
 4. **🔖 同书多版本**：部分书籍含多个版本（文件名带 `(2)`/`(3)` 后缀），可择一保留
+5. **🔄 持续更新**：书库不定期新增书籍与版本，Star / Watch 仓库即可追踪最新收录
 
 ---
 
